@@ -1,0 +1,42 @@
+@media (max-width: 480px) {
+  .container {
+    flex-direction: column; /* stack sidebar and content vertically */
+  }
+
+  .sidebar {
+    width: 100% !important; /* full width */
+    height: auto !important; /* auto height */
+    padding: 15px;
+    position: relative; /* remove sticky */
+  }
+
+  .nav-list {
+    display: flex;
+    flex-direction: column; /* vertical nav items */
+    gap: 8px;
+  }
+
+  .nav-item {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 16px;
+    text-align: left;
+    margin-bottom: 5px;
+    border-radius: 6px;
+  }
+
+  .content {
+    width: 100%;
+    padding: 20px 15px;
+    border-left: none; /* remove sidebar border */
+  }
+
+  .card-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .card {
+    width: 100%; /* full width cards */
+  }
+}
